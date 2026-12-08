@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("C# Step")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cb8fa1cb56129073a746a1e1f520f0b24cc4b56c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a8d4d2afa162347f7ce1521d95c7ba08c9d86cc5")]
 [assembly: System.Reflection.AssemblyProductAttribute("C# Step")]
 [assembly: System.Reflection.AssemblyTitleAttribute("C# Step")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
